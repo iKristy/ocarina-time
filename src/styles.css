@@ -521,6 +521,16 @@ main > *:not(.triforce-bg) {
 .song-note-icon[data-playing="true"] {
   color: var(--crest-gold-light);
   text-shadow: var(--song-note-glow);
+  animation: song-note-sway 1.2s ease-in-out infinite;
+}
+@keyframes song-note-sway {
+  0%,
+  100% {
+    transform: translateY(0) rotate(-5deg);
+  }
+  50% {
+    transform: translateY(-2px) rotate(5deg);
+  }
 }
 .song-scroll > ul {
   padding-inline: 2rem;
@@ -571,6 +581,7 @@ main > *:not(.triforce-bg) {
 @media (prefers-reduced-motion: reduce) {
   .ocarina-display[data-recording="true"] .ocarina-shape,
   .scarecrow-recording-dot,
+  .song-note-icon[data-playing="true"],
   .song-item:hover .song-sheen-layer::before {
     animation: none;
   }
