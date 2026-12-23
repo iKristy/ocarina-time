@@ -15,13 +15,13 @@ import { createOcarinaPlayer, SONGS, songTiming, type Note } from "@/lib/ocarina
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Ocarina of Time — Song Player" },
+      { title: "Ocarina of Time ♪ Song Player ♪" },
       {
         name: "description",
-        content: "Play the songs of Ocarina of Time on a blue ocarina, right from your phone.",
+        content: "Play the songs of Hyrule on a lil' blue ocarina, right from your phone.",
       },
-      { property: "og:title", content: "Ocarina of Time — Song Player" },
-      { property: "og:description", content: "Play the songs of Hyrule on the blue ocarina." },
+      { property: "og:title", content: "Ocarina of Time ♪ Song Player ♪" },
+      { property: "og:description", content: "Play the songs of Hyrule on a lil' blue ocarina." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
     ],
